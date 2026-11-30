@@ -44,7 +44,7 @@
       "description": "Planes fly in a straight line, but they often appear to curve on a flat map. Learn why this happens during long-distance travel.\n\nThis breakdown explains why the shortest path between two points on a globe is a great circle. While this route looks curved when transferred to a flat map, it is actually the most efficient trajectory for aircraft. We examine how projections distort our perception of distance, leading to routes like New York to Tokyo appearing to arc over Canada and Alaska.\n\nUnderstanding flight paths helps clarify why pilots follow these specific arcs instead of drawing a straight line on a standard atlas. By looking at the geometry of the Earth, we can see how map projections simplify navigation while creating visual illusions. Recognizing these differences in air travel routes provides a better grasp of global geography.\n\nSubscribe for weekly science breakdowns and let us know: have you ever looked at a flight path map and wondered why the route seemed so indirect?",
       "type": "short",
       "topic": "space",
-      "views": 52,
+      "views": 63,
       "url": "https://www.youtube.com/shorts/F8MiI63xTpQ",
       "thumbnail": "https://i.ytimg.com/vi/F8MiI63xTpQ/hqdefault.jpg",
       "slug": "this-is-why-flight-paths-look-so-weird"
@@ -60,7 +60,7 @@
       "description": "The thermal grill illusion makes your brain perceive burning heat by touching alternating warm and cool metal bars. Learn why this happens and how your senses can be tricked.\n\nThis breakdown explains the science behind the thermal grill, a phenomenon first described in 1896. When your skin contacts both temperatures simultaneously, the brain receives mixed signals that weaken the normal inhibitory effect of cold on pain. This creates a powerful sensation of heat that defies the actual temperature of the metal.\n\nUnderstanding how sensory perception works helps clarify why these conflicting inputs lead to such a convincing illusion. By examining the mechanics of nerve responses, we gain a clearer picture of how our bodies process complex environmental stimuli.\n\nSubscribe for weekly science breakdowns and let us know: have you ever experienced a sensation where your brain misidentified temperature?",
       "type": "short",
       "topic": "space",
-      "views": 38,
+      "views": 40,
       "url": "https://www.youtube.com/shorts/vS4kC_cBVKg",
       "thumbnail": "https://i.ytimg.com/vi/vS4kC_cBVKg/hqdefault.jpg",
       "slug": "why-does-this-feel-like-fire"
@@ -76,7 +76,7 @@
       "description": "Is your phone heat normal or a sign of damage? Learn the difference between standard operation and potential hardware risks.\n\nThis breakdown explains why your device warms up during common tasks like gaming or fast charging. While some heat is expected, we examine the warning signs that indicate your phone is struggling to manage its internal temperature. Understanding these limits is essential for maintaining your device's longevity.\n\nWe also look at how external factors, such as leaving your phone on a car dashboard in the sun, contribute to overheating. When internal sensors detect excessive levels, you may experience screen dimming or charging stops to prevent permanent damage. While it is tempting to cool it down quickly, we explain why using a fridge or freezer is counterproductive and how to safely stabilize your device instead.\n\nSubscribe for weekly tech breakdowns and let us know: have you ever had your device display an overheating warning after leaving it in direct sunlight?",
       "type": "short",
       "topic": "phone",
-      "views": 30,
+      "views": 39,
       "url": "https://www.youtube.com/shorts/PHSJbYuAeiA",
       "thumbnail": "https://i.ytimg.com/vi/PHSJbYuAeiA/hqdefault.jpg",
       "slug": "dont-do-this-when-your-phone-gets-hot"
@@ -89,7 +89,7 @@
       "description": "Master your hidden settings to improve your phone usage. These adjustments help you control privacy, notifications, and app behavior.\n\nThis breakdown covers essential configuration changes for both iPhone and Android users. Whether you want to silence scam calls, lock private photos, or set messages to delete automatically, these tweaks allow you to customize your device for better daily efficiency. We also examine how to stop music playback after you fall asleep, ensuring your media habits do not drain your battery overnight.\n\nUnderstanding these mobile settings helps you maintain better control over your digital environment. By adjusting these parameters, you can secure your personal data and minimize unwanted interruptions. Applying these technical adjustments ensures your handset functions exactly how you prefer.\n\nSubscribe for weekly tech breakdowns and let us know: which of these features do you plan to enable on your device today?",
       "type": "video",
       "topic": "phone",
-      "views": 16,
+      "views": 17,
       "url": "https://www.youtube.com/watch?v=gUggP4qnSH0",
       "thumbnail": "https://i.ytimg.com/vi/gUggP4qnSH0/hqdefault.jpg",
       "slug": "7-hidden-phone-settings-you-need-to-change-right-now"
@@ -106,7 +106,7 @@
       "description": "Driverless car technology relies on a precise fusion of sensors to navigate safely. Learn how these vehicles see the world.\n\nThis breakdown explains how a driverless car perceives its surroundings by coordinating data from cameras, LiDAR, and radar. By integrating information from these three distinct sources, the vehicle can accurately detect traffic lights, signs, lane lines, and obstacles. This system ensures the car maintains a clear understanding of its environment, even when operating in adverse weather conditions.\n\nWe examine how the combined input from these systems creates a reliable model of the road. Understanding the mechanics of how a driverless car identifies hazards provides a clearer picture of the current state of autonomous safety and navigation.\n\nSubscribe for weekly tech breakdowns and let us know: would you feel comfortable riding in a vehicle that relies entirely on sensor data to navigate?",
       "type": "short",
       "topic": "how",
-      "views": 981,
+      "views": 985,
       "url": "https://www.youtube.com/shorts/qLKk7Dq6NYQ",
       "thumbnail": "https://i.ytimg.com/vi/qLKk7Dq6NYQ/hqdefault.jpg",
       "slug": "what-happens-when-a-self-driving-car-gets-confused"
@@ -139,7 +139,7 @@
       "description": "Phone shutter mechanics explain why your device captures multiple frames to build a single, high-quality image. Learn how this process works.\n\nModern phone cameras continuously capture frames in the background while the app is open. Because sensors are often tiny, they rely on computational photography to compensate for hardware limitations. When you press the button, the system analyzes these frames and combines the best elements, pixel by pixel, to produce a final photo that looks much clearer than what the raw sensor could provide alone.\n\nUnderstanding how image processing works helps you get better results from your mobile photography. By knowing that your device is performing complex calculations during the shutter lag, you can better anticipate how to hold your device steady for the best output. This background processing is the primary reason your phone can handle challenging lighting conditions that would otherwise result in blurry or dark shots.\n\nSubscribe for weekly tech breakdowns and let us know: have you noticed your phone taking a moment to process images after you tap the shutter button?",
       "type": "short",
       "topic": "phone",
-      "views": 558,
+      "views": 559,
       "url": "https://www.youtube.com/shorts/hN43I9CeqGI",
       "thumbnail": "https://i.ytimg.com/vi/hN43I9CeqGI/hqdefault.jpg",
       "slug": "the-1-second-secret-to-perfect-phone-photos"
@@ -207,7 +207,7 @@
       "description": "AI data centers require massive amounts of water to keep their hardware cool. Learn how this infrastructure impacts local resources.\n\nModern artificial intelligence relies on thousands of high-performance chips that generate intense heat during operation. To prevent overheating, these facilities utilize cooling systems that evaporate water, similar to how sweat regulates human body temperature. This process is essential for maintaining server stability but creates a significant demand on utility infrastructure.\n\nLarge-scale AI data centers can consume up to 5 million gallons of water daily, a volume comparable to the needs of a town with 50,000 residents. This breakdown examines the environmental footprint of cloud computing and how the growth of machine learning models affects regional water usage. Understanding these hidden costs helps clarify the sustainability challenges facing the tech industry as hardware density continues to increase.\n\nSubscribe for weekly tech breakdowns and let us know: were you aware of the environmental resources required to power modern AI models?",
       "type": "short",
       "topic": "ai",
-      "views": 235,
+      "views": 238,
       "url": "https://www.youtube.com/shorts/qrf6I6H5ZPo",
       "thumbnail": "https://i.ytimg.com/vi/qrf6I6H5ZPo/hqdefault.jpg",
       "slug": "does-ai-really-drink-more-water-than-you"
@@ -272,7 +272,7 @@
       "description": "Common lightning myths are often dangerous. Learn the actual physics behind electrical storms to stay safe when weather turns.\n\nMany people believe that phones act as magnets for a strike, but this is only true if they are plugged into a wall outlet. We examine why common advice like crouching on the ground or relying on rubber tires for protection in a car is scientifically inaccurate. Understanding these misconceptions is essential for anyone who spends time outdoors.\n\nInstead of relying on outdated tips, focus on seeking shelter in a sturdy building or a fully enclosed metal vehicle. While the metal structure of a car provides safety by directing current around the exterior, it is not the tires that insulate you from the ground. By debunking these lightning myths, we can better prepare for severe weather events and avoid harmful behaviors.\n\nSubscribe for weekly science breakdowns and let us know: have you ever been taught safety advice that turned out to be incorrect?",
       "type": "short",
       "topic": "space",
-      "views": 351,
+      "views": 339,
       "url": "https://www.youtube.com/shorts/rtVfK1T0YXk",
       "thumbnail": "https://i.ytimg.com/vi/rtVfK1T0YXk/hqdefault.jpg",
       "slug": "why-rubber-tires-wont-save-you-from-lightning"
@@ -578,5 +578,5 @@
       "slug": "youre-time-traveling-right-now-heres-the-proof"
     }
   ],
-  "updated": "2026-11-29T17:53:28+00:00"
+  "updated": "2026-11-30T00:19:27+00:00"
 }
