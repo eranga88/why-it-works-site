@@ -44,7 +44,7 @@
       "description": "Noise-canceling headphones use sophisticated technology to block out the world. Learn exactly how they silence ambient noise.\n\nThis breakdown explains the mechanics behind active noise cancellation, where tiny microphones detect incoming sound waves. A chip then processes this data to generate an opposite sound wave, effectively neutralizing background hums. This process is most effective for consistent, low-frequency sounds like airplane engines and fans.\n\nUnderstanding how this sound cancellation works helps clarify the limitations of your gear. While these devices excel at quieting steady drones, they struggle with unpredictable or sharp noises. By learning the physics behind these audio tools, you can better manage your listening environment in noisy spaces.\n\nSubscribe for weekly tech breakdowns and let us know: do you find your headphones effective for focus, or do you prefer total silence?",
       "type": "short",
       "topic": "security",
-      "views": 21,
+      "views": 65,
       "url": "https://www.youtube.com/shorts/XeyCvscQ4FA",
       "thumbnail": "https://i.ytimg.com/vi/XeyCvscQ4FA/hqdefault.jpg",
       "slug": "how-to-make-the-world-go-quiet"
@@ -60,7 +60,7 @@
       "description": "Planes fly in a straight line, but they often appear to curve on a flat map. Learn why this happens during long-distance travel.\n\nThis breakdown explains why the shortest path between two points on a globe is a great circle. While this route looks curved when transferred to a flat map, it is actually the most efficient trajectory for aircraft. We examine how projections distort our perception of distance, leading to routes like New York to Tokyo appearing to arc over Canada and Alaska.\n\nUnderstanding flight paths helps clarify why pilots follow these specific arcs instead of drawing a straight line on a standard atlas. By looking at the geometry of the Earth, we can see how map projections simplify navigation while creating visual illusions. Recognizing these differences in air travel routes provides a better grasp of global geography.\n\nSubscribe for weekly science breakdowns and let us know: have you ever looked at a flight path map and wondered why the route seemed so indirect?",
       "type": "short",
       "topic": "space",
-      "views": 66,
+      "views": 69,
       "url": "https://www.youtube.com/shorts/F8MiI63xTpQ",
       "thumbnail": "https://i.ytimg.com/vi/F8MiI63xTpQ/hqdefault.jpg",
       "slug": "this-is-why-flight-paths-look-so-weird"
@@ -76,7 +76,7 @@
       "description": "The thermal grill illusion makes your brain perceive burning heat by touching alternating warm and cool metal bars. Learn why this happens and how your senses can be tricked.\n\nThis breakdown explains the science behind the thermal grill, a phenomenon first described in 1896. When your skin contacts both temperatures simultaneously, the brain receives mixed signals that weaken the normal inhibitory effect of cold on pain. This creates a powerful sensation of heat that defies the actual temperature of the metal.\n\nUnderstanding how sensory perception works helps clarify why these conflicting inputs lead to such a convincing illusion. By examining the mechanics of nerve responses, we gain a clearer picture of how our bodies process complex environmental stimuli.\n\nSubscribe for weekly science breakdowns and let us know: have you ever experienced a sensation where your brain misidentified temperature?",
       "type": "short",
       "topic": "space",
-      "views": 49,
+      "views": 50,
       "url": "https://www.youtube.com/shorts/vS4kC_cBVKg",
       "thumbnail": "https://i.ytimg.com/vi/vS4kC_cBVKg/hqdefault.jpg",
       "slug": "why-does-this-feel-like-fire"
@@ -92,7 +92,7 @@
       "description": "Is your phone heat normal or a sign of damage? Learn the difference between standard operation and potential hardware risks.\n\nThis breakdown explains why your device warms up during common tasks like gaming or fast charging. While some heat is expected, we examine the warning signs that indicate your phone is struggling to manage its internal temperature. Understanding these limits is essential for maintaining your device's longevity.\n\nWe also look at how external factors, such as leaving your phone on a car dashboard in the sun, contribute to overheating. When internal sensors detect excessive levels, you may experience screen dimming or charging stops to prevent permanent damage. While it is tempting to cool it down quickly, we explain why using a fridge or freezer is counterproductive and how to safely stabilize your device instead.\n\nSubscribe for weekly tech breakdowns and let us know: have you ever had your device display an overheating warning after leaving it in direct sunlight?",
       "type": "short",
       "topic": "phone",
-      "views": 46,
+      "views": 52,
       "url": "https://www.youtube.com/shorts/PHSJbYuAeiA",
       "thumbnail": "https://i.ytimg.com/vi/PHSJbYuAeiA/hqdefault.jpg",
       "slug": "dont-do-this-when-your-phone-gets-hot"
@@ -122,7 +122,7 @@
       "description": "Driverless car technology relies on a precise fusion of sensors to navigate safely. Learn how these vehicles see the world.\n\nThis breakdown explains how a driverless car perceives its surroundings by coordinating data from cameras, LiDAR, and radar. By integrating information from these three distinct sources, the vehicle can accurately detect traffic lights, signs, lane lines, and obstacles. This system ensures the car maintains a clear understanding of its environment, even when operating in adverse weather conditions.\n\nWe examine how the combined input from these systems creates a reliable model of the road. Understanding the mechanics of how a driverless car identifies hazards provides a clearer picture of the current state of autonomous safety and navigation.\n\nSubscribe for weekly tech breakdowns and let us know: would you feel comfortable riding in a vehicle that relies entirely on sensor data to navigate?",
       "type": "short",
       "topic": "how",
-      "views": 1021,
+      "views": 1009,
       "url": "https://www.youtube.com/shorts/qLKk7Dq6NYQ",
       "thumbnail": "https://i.ytimg.com/vi/qLKk7Dq6NYQ/hqdefault.jpg",
       "slug": "what-happens-when-a-self-driving-car-gets-confused"
@@ -172,7 +172,7 @@
       "description": "The future of AI is reshaping the global job market by automating routine tasks while creating entirely new professional roles.\n\nThis breakdown examines how the integration of advanced technology is impacting our daily lives. We analyze the rise of self-driving cars and specialized AI assistants that are already changing how doctors manage patient care and how individuals handle personal scheduling. As these systems become more sophisticated, the physical footprint of the industry is expanding rapidly through the construction of massive AI data centers.\n\nUnderstanding these shifts helps you navigate the changing economy as millions of traditional jobs disappear and new opportunities emerge. We look at the practical implications of these advancements to provide a clearer picture of how automation will influence your career trajectory and the broader labor landscape in the coming years.\n\nSubscribe for weekly tech breakdowns and let us know: are you concerned about how these tools will impact your specific field of work?",
       "type": "short",
       "topic": "ai",
-      "views": 59,
+      "views": 60,
       "url": "https://www.youtube.com/shorts/CEMoBZjDCrI",
       "thumbnail": "https://i.ytimg.com/vi/CEMoBZjDCrI/hqdefault.jpg",
       "slug": "will-ai-replace-us-by-2030"
@@ -223,7 +223,7 @@
       "description": "AI data centers require massive amounts of water to keep their hardware cool. Learn how this infrastructure impacts local resources.\n\nModern artificial intelligence relies on thousands of high-performance chips that generate intense heat during operation. To prevent overheating, these facilities utilize cooling systems that evaporate water, similar to how sweat regulates human body temperature. This process is essential for maintaining server stability but creates a significant demand on utility infrastructure.\n\nLarge-scale AI data centers can consume up to 5 million gallons of water daily, a volume comparable to the needs of a town with 50,000 residents. This breakdown examines the environmental footprint of cloud computing and how the growth of machine learning models affects regional water usage. Understanding these hidden costs helps clarify the sustainability challenges facing the tech industry as hardware density continues to increase.\n\nSubscribe for weekly tech breakdowns and let us know: were you aware of the environmental resources required to power modern AI models?",
       "type": "short",
       "topic": "ai",
-      "views": 240,
+      "views": 244,
       "url": "https://www.youtube.com/shorts/qrf6I6H5ZPo",
       "thumbnail": "https://i.ytimg.com/vi/qrf6I6H5ZPo/hqdefault.jpg",
       "slug": "does-ai-really-drink-more-water-than-you"
@@ -594,5 +594,5 @@
       "slug": "youre-time-traveling-right-now-heres-the-proof"
     }
   ],
-  "updated": "2026-11-30T13:43:16+00:00"
+  "updated": "2026-12-01T05:48:38+00:00"
 }
