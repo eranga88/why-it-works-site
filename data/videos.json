@@ -45,7 +45,7 @@
       "description": "Public USB charger ports can be a security risk for your phone. Learn how to protect your data from potential malware threats.\n\nThis breakdown explains the reality of juice jacking, a method where malicious hardware targets devices connected to public charging stations. While actual attacks remain rare, understanding the mechanics of how data is transferred through cables helps you make safer choices when you are away from home. Most modern smartphones now require explicit permission to share data, which serves as your first line of defense.\n\nTo keep your information private, we recommend using your own wall outlet or a portable power bank whenever possible. If you must use a public port, always tap don't trust if your device prompts you to share data with an unknown connection. Following these simple habits ensures you can charge your battery without compromising your digital security.\n\nSubscribe for weekly tech breakdowns and let us know: do you carry a portable power bank, or do you rely on public charging stations?",
       "type": "short",
       "topic": "phone",
-      "views": 9,
+      "views": 25,
       "url": "https://www.youtube.com/shorts/WcerpdXA1rY",
       "thumbnail": "https://i.ytimg.com/vi/WcerpdXA1rY/hqdefault.jpg",
       "slug": "why-you-should-never-use-public-usb-chargers"
@@ -61,7 +61,7 @@
       "description": "Restart your phone weekly to clear your memory and thwart zero-click attacks. This simple habit keeps your device running securely.\n\nRegularly performing a full reboot is an effective way to wipe active malware from your device memory. This breakdown explains why a weekly cycle is necessary for maintaining digital hygiene and how it acts as a primary defense against sophisticated exploits that don't require user interaction.\n\nBeyond manual reboots, protecting your data requires consistent mobile security habits. We cover the importance of keeping your operating system updated, downloading apps only from official stores, and avoiding public Wi-Fi networks to minimize exposure. Implementing these steps provides a robust layer of protection for your personal information.\n\nSubscribe for weekly tech breakdowns and let us know: how often do you restart your phone to keep it running smoothly?",
       "type": "short",
       "topic": "phone",
-      "views": 12,
+      "views": 17,
       "url": "https://www.youtube.com/shorts/poCCeLgb8cY",
       "thumbnail": "https://i.ytimg.com/vi/poCCeLgb8cY/hqdefault.jpg",
       "slug": "why-you-should-never-leave-your-phone-on-24-7"
@@ -660,5 +660,5 @@
       "slug": "youre-time-traveling-right-now-heres-the-proof"
     }
   ],
-  "updated": "2026-12-04T14:52:52+00:00"
+  "updated": "2026-12-04T22:31:40+00:00"
 }
