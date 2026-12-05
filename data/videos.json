@@ -45,7 +45,7 @@
       "description": "Public USB charger ports can be a security risk for your phone. Learn how to protect your data from potential malware threats.\n\nThis breakdown explains the reality of juice jacking, a method where malicious hardware targets devices connected to public charging stations. While actual attacks remain rare, understanding the mechanics of how data is transferred through cables helps you make safer choices when you are away from home. Most modern smartphones now require explicit permission to share data, which serves as your first line of defense.\n\nTo keep your information private, we recommend using your own wall outlet or a portable power bank whenever possible. If you must use a public port, always tap don't trust if your device prompts you to share data with an unknown connection. Following these simple habits ensures you can charge your battery without compromising your digital security.\n\nSubscribe for weekly tech breakdowns and let us know: do you carry a portable power bank, or do you rely on public charging stations?",
       "type": "short",
       "topic": "phone",
-      "views": 25,
+      "views": 58,
       "url": "https://www.youtube.com/shorts/WcerpdXA1rY",
       "thumbnail": "https://i.ytimg.com/vi/WcerpdXA1rY/hqdefault.jpg",
       "slug": "why-you-should-never-use-public-usb-chargers"
@@ -61,7 +61,7 @@
       "description": "Restart your phone weekly to clear your memory and thwart zero-click attacks. This simple habit keeps your device running securely.\n\nRegularly performing a full reboot is an effective way to wipe active malware from your device memory. This breakdown explains why a weekly cycle is necessary for maintaining digital hygiene and how it acts as a primary defense against sophisticated exploits that don't require user interaction.\n\nBeyond manual reboots, protecting your data requires consistent mobile security habits. We cover the importance of keeping your operating system updated, downloading apps only from official stores, and avoiding public Wi-Fi networks to minimize exposure. Implementing these steps provides a robust layer of protection for your personal information.\n\nSubscribe for weekly tech breakdowns and let us know: how often do you restart your phone to keep it running smoothly?",
       "type": "short",
       "topic": "phone",
-      "views": 17,
+      "views": 24,
       "url": "https://www.youtube.com/shorts/poCCeLgb8cY",
       "thumbnail": "https://i.ytimg.com/vi/poCCeLgb8cY/hqdefault.jpg",
       "slug": "why-you-should-never-leave-your-phone-on-24-7"
@@ -126,7 +126,7 @@
       "description": "Planes fly in a straight line, but they often appear to curve on a flat map. Learn why this happens during long-distance travel.\n\nThis breakdown explains why the shortest path between two points on a globe is a great circle. While this route looks curved when transferred to a flat map, it is actually the most efficient trajectory for aircraft. We examine how projections distort our perception of distance, leading to routes like New York to Tokyo appearing to arc over Canada and Alaska.\n\nUnderstanding flight paths helps clarify why pilots follow these specific arcs instead of drawing a straight line on a standard atlas. By looking at the geometry of the Earth, we can see how map projections simplify navigation while creating visual illusions. Recognizing these differences in air travel routes provides a better grasp of global geography.\n\nSubscribe for weekly science breakdowns and let us know: have you ever looked at a flight path map and wondered why the route seemed so indirect?",
       "type": "short",
       "topic": "space",
-      "views": 78,
+      "views": 79,
       "url": "https://www.youtube.com/shorts/F8MiI63xTpQ",
       "thumbnail": "https://i.ytimg.com/vi/F8MiI63xTpQ/hqdefault.jpg",
       "slug": "this-is-why-flight-paths-look-so-weird"
@@ -158,7 +158,7 @@
       "description": "Is your phone heat normal or a sign of damage? Learn the difference between standard operation and potential hardware risks.\n\nThis breakdown explains why your device warms up during common tasks like gaming or fast charging. While some heat is expected, we examine the warning signs that indicate your phone is struggling to manage its internal temperature. Understanding these limits is essential for maintaining your device's longevity.\n\nWe also look at how external factors, such as leaving your phone on a car dashboard in the sun, contribute to overheating. When internal sensors detect excessive levels, you may experience screen dimming or charging stops to prevent permanent damage. While it is tempting to cool it down quickly, we explain why using a fridge or freezer is counterproductive and how to safely stabilize your device instead.\n\nSubscribe for weekly tech breakdowns and let us know: have you ever had your device display an overheating warning after leaving it in direct sunlight?",
       "type": "short",
       "topic": "phone",
-      "views": 52,
+      "views": 53,
       "url": "https://www.youtube.com/shorts/PHSJbYuAeiA",
       "thumbnail": "https://i.ytimg.com/vi/PHSJbYuAeiA/hqdefault.jpg",
       "slug": "dont-do-this-when-your-phone-gets-hot"
@@ -188,7 +188,7 @@
       "description": "Driverless car technology relies on a precise fusion of sensors to navigate safely. Learn how these vehicles see the world.\n\nThis breakdown explains how a driverless car perceives its surroundings by coordinating data from cameras, LiDAR, and radar. By integrating information from these three distinct sources, the vehicle can accurately detect traffic lights, signs, lane lines, and obstacles. This system ensures the car maintains a clear understanding of its environment, even when operating in adverse weather conditions.\n\nWe examine how the combined input from these systems creates a reliable model of the road. Understanding the mechanics of how a driverless car identifies hazards provides a clearer picture of the current state of autonomous safety and navigation.\n\nSubscribe for weekly tech breakdowns and let us know: would you feel comfortable riding in a vehicle that relies entirely on sensor data to navigate?",
       "type": "short",
       "topic": "how",
-      "views": 1051,
+      "views": 1052,
       "url": "https://www.youtube.com/shorts/qLKk7Dq6NYQ",
       "thumbnail": "https://i.ytimg.com/vi/qLKk7Dq6NYQ/hqdefault.jpg",
       "slug": "what-happens-when-a-self-driving-car-gets-confused"
@@ -660,5 +660,5 @@
       "slug": "youre-time-traveling-right-now-heres-the-proof"
     }
   ],
-  "updated": "2026-12-04T22:31:40+00:00"
+  "updated": "2026-12-05T07:48:41+00:00"
 }
