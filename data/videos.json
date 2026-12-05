@@ -31,8 +31,24 @@
       "label": "How it works"
     }
   ],
-  "count": 39,
+  "count": 40,
   "videos": [
+    {
+      "id": "ons1hUItmYw",
+      "title": "The ionosphere isn't supposed to look like this",
+      "tags": [
+        "space",
+        "science"
+      ],
+      "published": "2026-12-05T12:00:35+00:00",
+      "description": "The Artemis II rocket launch punched a massive hole in the ionosphere. Learn how this event disrupted GPS navigation signals.\n\nWhen a powerful rocket ascends, the exhaust plume can create temporary openings in the ionosphere, the layer of our atmosphere filled with charged particles. Researchers in Taiwan utilized a network of GPS stations to map these disturbances, discovering that the resulting streaks were significantly larger than any previously recorded observations. \n\nThis breakdown explores the mechanics of how human-made space flight creates a temporary atmospheric anomaly. While the scale of the impact is vast, we examine why the ionosphere is capable of healing itself within a few hours. Understanding these interactions is critical as we increase the frequency of launches and rely more heavily on precise satellite positioning for daily technology.\n\nSubscribe for weekly science breakdowns and let us know: were you aware that rocket launches could have a measurable impact on global atmospheric conditions?",
+      "type": "short",
+      "topic": "space",
+      "views": 207,
+      "url": "https://www.youtube.com/shorts/ons1hUItmYw",
+      "thumbnail": "https://i.ytimg.com/vi/ons1hUItmYw/hqdefault.jpg",
+      "slug": "the-ionosphere-isnt-supposed-to-look-like-this"
+    },
     {
       "id": "WcerpdXA1rY",
       "title": "Why you should NEVER use public USB chargers ⚠️",
@@ -45,7 +61,7 @@
       "description": "Public USB charger ports can be a security risk for your phone. Learn how to protect your data from potential malware threats.\n\nThis breakdown explains the reality of juice jacking, a method where malicious hardware targets devices connected to public charging stations. While actual attacks remain rare, understanding the mechanics of how data is transferred through cables helps you make safer choices when you are away from home. Most modern smartphones now require explicit permission to share data, which serves as your first line of defense.\n\nTo keep your information private, we recommend using your own wall outlet or a portable power bank whenever possible. If you must use a public port, always tap don't trust if your device prompts you to share data with an unknown connection. Following these simple habits ensures you can charge your battery without compromising your digital security.\n\nSubscribe for weekly tech breakdowns and let us know: do you carry a portable power bank, or do you rely on public charging stations?",
       "type": "short",
       "topic": "phone",
-      "views": 58,
+      "views": 107,
       "url": "https://www.youtube.com/shorts/WcerpdXA1rY",
       "thumbnail": "https://i.ytimg.com/vi/WcerpdXA1rY/hqdefault.jpg",
       "slug": "why-you-should-never-use-public-usb-chargers"
@@ -61,7 +77,7 @@
       "description": "Restart your phone weekly to clear your memory and thwart zero-click attacks. This simple habit keeps your device running securely.\n\nRegularly performing a full reboot is an effective way to wipe active malware from your device memory. This breakdown explains why a weekly cycle is necessary for maintaining digital hygiene and how it acts as a primary defense against sophisticated exploits that don't require user interaction.\n\nBeyond manual reboots, protecting your data requires consistent mobile security habits. We cover the importance of keeping your operating system updated, downloading apps only from official stores, and avoiding public Wi-Fi networks to minimize exposure. Implementing these steps provides a robust layer of protection for your personal information.\n\nSubscribe for weekly tech breakdowns and let us know: how often do you restart your phone to keep it running smoothly?",
       "type": "short",
       "topic": "phone",
-      "views": 24,
+      "views": 31,
       "url": "https://www.youtube.com/shorts/poCCeLgb8cY",
       "thumbnail": "https://i.ytimg.com/vi/poCCeLgb8cY/hqdefault.jpg",
       "slug": "why-you-should-never-leave-your-phone-on-24-7"
@@ -110,7 +126,7 @@
       "description": "Noise-canceling headphones use sophisticated technology to block out the world. Learn exactly how they silence ambient noise.\n\nThis breakdown explains the mechanics behind active noise cancellation, where tiny microphones detect incoming sound waves. A chip then processes this data to generate an opposite sound wave, effectively neutralizing background hums. This process is most effective for consistent, low-frequency sounds like airplane engines and fans.\n\nUnderstanding how this sound cancellation works helps clarify the limitations of your gear. While these devices excel at quieting steady drones, they struggle with unpredictable or sharp noises. By learning the physics behind these audio tools, you can better manage your listening environment in noisy spaces.\n\nSubscribe for weekly tech breakdowns and let us know: do you find your headphones effective for focus, or do you prefer total silence?",
       "type": "short",
       "topic": "security",
-      "views": 134,
+      "views": 135,
       "url": "https://www.youtube.com/shorts/XeyCvscQ4FA",
       "thumbnail": "https://i.ytimg.com/vi/XeyCvscQ4FA/hqdefault.jpg",
       "slug": "how-to-make-the-world-go-quiet"
@@ -171,7 +187,7 @@
       "description": "Master your hidden settings to improve your phone usage. These adjustments help you control privacy, notifications, and app behavior.\n\nThis breakdown covers essential configuration changes for both iPhone and Android users. Whether you want to silence scam calls, lock private photos, or set messages to delete automatically, these tweaks allow you to customize your device for better daily efficiency. We also examine how to stop music playback after you fall asleep, ensuring your media habits do not drain your battery overnight.\n\nUnderstanding these mobile settings helps you maintain better control over your digital environment. By adjusting these parameters, you can secure your personal data and minimize unwanted interruptions. Applying these technical adjustments ensures your handset functions exactly how you prefer.\n\nSubscribe for weekly tech breakdowns and let us know: which of these features do you plan to enable on your device today?",
       "type": "video",
       "topic": "phone",
-      "views": 23,
+      "views": 24,
       "url": "https://www.youtube.com/watch?v=gUggP4qnSH0",
       "thumbnail": "https://i.ytimg.com/vi/gUggP4qnSH0/hqdefault.jpg",
       "slug": "7-hidden-phone-settings-you-need-to-change-right-now"
@@ -660,5 +676,5 @@
       "slug": "youre-time-traveling-right-now-heres-the-proof"
     }
   ],
-  "updated": "2026-12-05T07:48:41+00:00"
+  "updated": "2026-12-05T18:01:47+00:00"
 }
