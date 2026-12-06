@@ -44,7 +44,7 @@
       "description": "The Artemis II rocket launch punched a massive hole in the ionosphere. Learn how this event disrupted GPS navigation signals.\n\nWhen a powerful rocket ascends, the exhaust plume can create temporary openings in the ionosphere, the layer of our atmosphere filled with charged particles. Researchers in Taiwan utilized a network of GPS stations to map these disturbances, discovering that the resulting streaks were significantly larger than any previously recorded observations. \n\nThis breakdown explores the mechanics of how human-made space flight creates a temporary atmospheric anomaly. While the scale of the impact is vast, we examine why the ionosphere is capable of healing itself within a few hours. Understanding these interactions is critical as we increase the frequency of launches and rely more heavily on precise satellite positioning for daily technology.\n\nSubscribe for weekly science breakdowns and let us know: were you aware that rocket launches could have a measurable impact on global atmospheric conditions?",
       "type": "short",
       "topic": "space",
-      "views": 207,
+      "views": 258,
       "url": "https://www.youtube.com/shorts/ons1hUItmYw",
       "thumbnail": "https://i.ytimg.com/vi/ons1hUItmYw/hqdefault.jpg",
       "slug": "the-ionosphere-isnt-supposed-to-look-like-this"
@@ -61,7 +61,7 @@
       "description": "Public USB charger ports can be a security risk for your phone. Learn how to protect your data from potential malware threats.\n\nThis breakdown explains the reality of juice jacking, a method where malicious hardware targets devices connected to public charging stations. While actual attacks remain rare, understanding the mechanics of how data is transferred through cables helps you make safer choices when you are away from home. Most modern smartphones now require explicit permission to share data, which serves as your first line of defense.\n\nTo keep your information private, we recommend using your own wall outlet or a portable power bank whenever possible. If you must use a public port, always tap don't trust if your device prompts you to share data with an unknown connection. Following these simple habits ensures you can charge your battery without compromising your digital security.\n\nSubscribe for weekly tech breakdowns and let us know: do you carry a portable power bank, or do you rely on public charging stations?",
       "type": "short",
       "topic": "phone",
-      "views": 107,
+      "views": 132,
       "url": "https://www.youtube.com/shorts/WcerpdXA1rY",
       "thumbnail": "https://i.ytimg.com/vi/WcerpdXA1rY/hqdefault.jpg",
       "slug": "why-you-should-never-use-public-usb-chargers"
@@ -204,7 +204,7 @@
       "description": "Driverless car technology relies on a precise fusion of sensors to navigate safely. Learn how these vehicles see the world.\n\nThis breakdown explains how a driverless car perceives its surroundings by coordinating data from cameras, LiDAR, and radar. By integrating information from these three distinct sources, the vehicle can accurately detect traffic lights, signs, lane lines, and obstacles. This system ensures the car maintains a clear understanding of its environment, even when operating in adverse weather conditions.\n\nWe examine how the combined input from these systems creates a reliable model of the road. Understanding the mechanics of how a driverless car identifies hazards provides a clearer picture of the current state of autonomous safety and navigation.\n\nSubscribe for weekly tech breakdowns and let us know: would you feel comfortable riding in a vehicle that relies entirely on sensor data to navigate?",
       "type": "short",
       "topic": "how",
-      "views": 1052,
+      "views": 1053,
       "url": "https://www.youtube.com/shorts/qLKk7Dq6NYQ",
       "thumbnail": "https://i.ytimg.com/vi/qLKk7Dq6NYQ/hqdefault.jpg",
       "slug": "what-happens-when-a-self-driving-car-gets-confused"
@@ -676,5 +676,5 @@
       "slug": "youre-time-traveling-right-now-heres-the-proof"
     }
   ],
-  "updated": "2026-12-05T18:01:47+00:00"
+  "updated": "2026-12-06T00:07:26+00:00"
 }
