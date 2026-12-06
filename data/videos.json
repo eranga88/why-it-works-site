@@ -44,7 +44,7 @@
       "description": "The Artemis II rocket launch punched a massive hole in the ionosphere. Learn how this event disrupted GPS navigation signals.\n\nWhen a powerful rocket ascends, the exhaust plume can create temporary openings in the ionosphere, the layer of our atmosphere filled with charged particles. Researchers in Taiwan utilized a network of GPS stations to map these disturbances, discovering that the resulting streaks were significantly larger than any previously recorded observations. \n\nThis breakdown explores the mechanics of how human-made space flight creates a temporary atmospheric anomaly. While the scale of the impact is vast, we examine why the ionosphere is capable of healing itself within a few hours. Understanding these interactions is critical as we increase the frequency of launches and rely more heavily on precise satellite positioning for daily technology.\n\nSubscribe for weekly science breakdowns and let us know: were you aware that rocket launches could have a measurable impact on global atmospheric conditions?",
       "type": "short",
       "topic": "space",
-      "views": 258,
+      "views": 265,
       "url": "https://www.youtube.com/shorts/ons1hUItmYw",
       "thumbnail": "https://i.ytimg.com/vi/ons1hUItmYw/hqdefault.jpg",
       "slug": "the-ionosphere-isnt-supposed-to-look-like-this"
@@ -61,7 +61,7 @@
       "description": "Public USB charger ports can be a security risk for your phone. Learn how to protect your data from potential malware threats.\n\nThis breakdown explains the reality of juice jacking, a method where malicious hardware targets devices connected to public charging stations. While actual attacks remain rare, understanding the mechanics of how data is transferred through cables helps you make safer choices when you are away from home. Most modern smartphones now require explicit permission to share data, which serves as your first line of defense.\n\nTo keep your information private, we recommend using your own wall outlet or a portable power bank whenever possible. If you must use a public port, always tap don't trust if your device prompts you to share data with an unknown connection. Following these simple habits ensures you can charge your battery without compromising your digital security.\n\nSubscribe for weekly tech breakdowns and let us know: do you carry a portable power bank, or do you rely on public charging stations?",
       "type": "short",
       "topic": "phone",
-      "views": 132,
+      "views": 168,
       "url": "https://www.youtube.com/shorts/WcerpdXA1rY",
       "thumbnail": "https://i.ytimg.com/vi/WcerpdXA1rY/hqdefault.jpg",
       "slug": "why-you-should-never-use-public-usb-chargers"
@@ -93,7 +93,7 @@
       "description": "Falling into a black hole results in different fates depending on the size of the object. Learn how gravity impacts your journey.\n\nThis breakdown explains the physics behind what happens when an object crosses the event horizon. We differentiate between small and supermassive black holes to show why the experience varies significantly. Smaller objects encounter extreme tidal forces that lead to spaghettification, a process where intense gravity stretches matter into thin strands.\n\nIn contrast, falling into a supermassive black hole is a gentler experience at the edge. From the perspective of an external observer, you would appear to freeze in time rather than being instantly crushed. Understanding these distinct gravitational effects helps clarify the mechanics of space-time near these massive cosmic structures.\n\nSubscribe for weekly science breakdowns and let us know: if you could safely observe a black hole, would you prefer to stay at a distance or get closer?",
       "type": "short",
       "topic": "space",
-      "views": 45,
+      "views": 41,
       "url": "https://www.youtube.com/shorts/wg3pgnfizQE",
       "thumbnail": "https://i.ytimg.com/vi/wg3pgnfizQE/hqdefault.jpg",
       "slug": "why-you-dont-want-to-get-near-a-black-hole"
@@ -158,7 +158,7 @@
       "description": "The thermal grill illusion makes your brain perceive burning heat by touching alternating warm and cool metal bars. Learn why this happens and how your senses can be tricked.\n\nThis breakdown explains the science behind the thermal grill, a phenomenon first described in 1896. When your skin contacts both temperatures simultaneously, the brain receives mixed signals that weaken the normal inhibitory effect of cold on pain. This creates a powerful sensation of heat that defies the actual temperature of the metal.\n\nUnderstanding how sensory perception works helps clarify why these conflicting inputs lead to such a convincing illusion. By examining the mechanics of nerve responses, we gain a clearer picture of how our bodies process complex environmental stimuli.\n\nSubscribe for weekly science breakdowns and let us know: have you ever experienced a sensation where your brain misidentified temperature?",
       "type": "short",
       "topic": "space",
-      "views": 52,
+      "views": 53,
       "url": "https://www.youtube.com/shorts/vS4kC_cBVKg",
       "thumbnail": "https://i.ytimg.com/vi/vS4kC_cBVKg/hqdefault.jpg",
       "slug": "why-does-this-feel-like-fire"
@@ -676,5 +676,5 @@
       "slug": "youre-time-traveling-right-now-heres-the-proof"
     }
   ],
-  "updated": "2026-12-06T00:07:26+00:00"
+  "updated": "2026-12-06T07:37:01+00:00"
 }
