@@ -31,8 +31,25 @@
       "label": "How it works"
     }
   ],
-  "count": 40,
+  "count": 41,
   "videos": [
+    {
+      "id": "cdTjUOEI0D8",
+      "title": "Is this the end of delivery drivers? 🤖💨",
+      "tags": [
+        "automation",
+        "delivery",
+        "robotics"
+      ],
+      "published": "2026-12-06T12:00:20+00:00",
+      "description": "Drone delivery is moving from concept to reality as new technology allows packages to travel 10 miles in just 10 minutes. Learn how these systems navigate and drop off items safely.\n\nThis breakdown explains the mechanics behind autonomous package transport, detailing how a drone launches from a store and hovers precisely over a delivery location. By using a cable-based lowering system, the vehicle can steer items directly into a customer's yard, minimizing the need for manual handling. We look at how these flight systems maintain stability during the final drop-off phase to ensure accuracy.\n\nInvestment in the sector is growing rapidly, with companies like Zipline securing significant funding to expand their logistics networks. Understanding the path of a delivery drone reveals how this technology overcomes the challenges of last-mile transport. We examine the current state of these autonomous fleets to see how they are reshaping modern distribution.\n\nSubscribe for weekly tech breakdowns and let us know: would you trust an autonomous vehicle to drop a package in your yard?",
+      "type": "short",
+      "topic": "how",
+      "views": 100,
+      "url": "https://www.youtube.com/shorts/cdTjUOEI0D8",
+      "thumbnail": "https://i.ytimg.com/vi/cdTjUOEI0D8/hqdefault.jpg",
+      "slug": "is-this-the-end-of-delivery-drivers"
+    },
     {
       "id": "ons1hUItmYw",
       "title": "The ionosphere isn't supposed to look like this",
@@ -44,7 +61,7 @@
       "description": "The Artemis II rocket launch punched a massive hole in the ionosphere. Learn how this event disrupted GPS navigation signals.\n\nWhen a powerful rocket ascends, the exhaust plume can create temporary openings in the ionosphere, the layer of our atmosphere filled with charged particles. Researchers in Taiwan utilized a network of GPS stations to map these disturbances, discovering that the resulting streaks were significantly larger than any previously recorded observations. \n\nThis breakdown explores the mechanics of how human-made space flight creates a temporary atmospheric anomaly. While the scale of the impact is vast, we examine why the ionosphere is capable of healing itself within a few hours. Understanding these interactions is critical as we increase the frequency of launches and rely more heavily on precise satellite positioning for daily technology.\n\nSubscribe for weekly science breakdowns and let us know: were you aware that rocket launches could have a measurable impact on global atmospheric conditions?",
       "type": "short",
       "topic": "space",
-      "views": 265,
+      "views": 268,
       "url": "https://www.youtube.com/shorts/ons1hUItmYw",
       "thumbnail": "https://i.ytimg.com/vi/ons1hUItmYw/hqdefault.jpg",
       "slug": "the-ionosphere-isnt-supposed-to-look-like-this"
@@ -61,7 +78,7 @@
       "description": "Public USB charger ports can be a security risk for your phone. Learn how to protect your data from potential malware threats.\n\nThis breakdown explains the reality of juice jacking, a method where malicious hardware targets devices connected to public charging stations. While actual attacks remain rare, understanding the mechanics of how data is transferred through cables helps you make safer choices when you are away from home. Most modern smartphones now require explicit permission to share data, which serves as your first line of defense.\n\nTo keep your information private, we recommend using your own wall outlet or a portable power bank whenever possible. If you must use a public port, always tap don't trust if your device prompts you to share data with an unknown connection. Following these simple habits ensures you can charge your battery without compromising your digital security.\n\nSubscribe for weekly tech breakdowns and let us know: do you carry a portable power bank, or do you rely on public charging stations?",
       "type": "short",
       "topic": "phone",
-      "views": 168,
+      "views": 207,
       "url": "https://www.youtube.com/shorts/WcerpdXA1rY",
       "thumbnail": "https://i.ytimg.com/vi/WcerpdXA1rY/hqdefault.jpg",
       "slug": "why-you-should-never-use-public-usb-chargers"
@@ -676,5 +693,5 @@
       "slug": "youre-time-traveling-right-now-heres-the-proof"
     }
   ],
-  "updated": "2026-12-06T07:37:01+00:00"
+  "updated": "2026-12-06T17:53:33+00:00"
 }
