@@ -31,8 +31,24 @@
       "label": "How it works"
     }
   ],
-  "count": 42,
+  "count": 43,
   "videos": [
+    {
+      "id": "O3NMIaq99sE",
+      "title": "Did We Just Find Betelgeuse's Secret Partner?",
+      "tags": [
+        "space",
+        "astronomy"
+      ],
+      "published": "2026-12-08T12:00:36+00:00",
+      "description": "A newly discovered star named Siwarha explains the mysterious dimming cycle of Betelgeuse. Learn how this interaction works.\n\nAstronomers have identified a companion star, Siwarha, orbiting the red supergiant Betelgeuse. This breakdown explains how Siwarha plows through the outer atmosphere of the larger star, creating a trail of gas that accounts for the dimming observed over the last six years. Understanding this orbital dance provides clarity on why the star fluctuates in brightness and what it means for its future evolution.\n\nBeyond current observations, this discovery offers insights into the ultimate fate of Betelgeuse. As the companion star influences the structure of the red supergiant, researchers believe the interaction may accelerate the timeline toward a potential supernova. We examine the mechanics of this stellar relationship to provide a clearer picture of how binary systems influence the life cycles of massive stars.\n\nSubscribe for weekly science breakdowns and let us know: were you surprised to learn that a hidden star is responsible for the dimming of Betelgeuse?",
+      "type": "short",
+      "topic": "space",
+      "views": 103,
+      "url": "https://www.youtube.com/shorts/O3NMIaq99sE",
+      "thumbnail": "https://i.ytimg.com/vi/O3NMIaq99sE/hqdefault.jpg",
+      "slug": "did-we-just-find-betelgeuses-secret-partner"
+    },
     {
       "id": "1hqiDlP8O-c",
       "title": "The Terrifying Moment a Star Was Consumed 🪐💥",
@@ -709,5 +725,5 @@
       "slug": "youre-time-traveling-right-now-heres-the-proof"
     }
   ],
-  "updated": "2026-12-08T10:57:17+00:00"
+  "updated": "2026-12-08T23:35:14+00:00"
 }
