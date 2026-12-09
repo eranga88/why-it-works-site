@@ -44,7 +44,7 @@
       "description": "A newly discovered star named Siwarha explains the mysterious dimming cycle of Betelgeuse. Learn how this interaction works.\n\nAstronomers have identified a companion star, Siwarha, orbiting the red supergiant Betelgeuse. This breakdown explains how Siwarha plows through the outer atmosphere of the larger star, creating a trail of gas that accounts for the dimming observed over the last six years. Understanding this orbital dance provides clarity on why the star fluctuates in brightness and what it means for its future evolution.\n\nBeyond current observations, this discovery offers insights into the ultimate fate of Betelgeuse. As the companion star influences the structure of the red supergiant, researchers believe the interaction may accelerate the timeline toward a potential supernova. We examine the mechanics of this stellar relationship to provide a clearer picture of how binary systems influence the life cycles of massive stars.\n\nSubscribe for weekly science breakdowns and let us know: were you surprised to learn that a hidden star is responsible for the dimming of Betelgeuse?",
       "type": "short",
       "topic": "space",
-      "views": 103,
+      "views": 113,
       "url": "https://www.youtube.com/shorts/O3NMIaq99sE",
       "thumbnail": "https://i.ytimg.com/vi/O3NMIaq99sE/hqdefault.jpg",
       "slug": "did-we-just-find-betelgeuses-secret-partner"
@@ -60,7 +60,7 @@
       "description": "Astronomers recently captured a star merger in the Andromeda galaxy, witnessing a cosmic event that ended in a massive eruption.\n\nThis breakdown explains how a star grew over seven years before colliding with a smaller companion during seven orbits. By documenting this process with the James Webb Space Telescope, researchers have gained a clearer look at how stellar systems evolve and the violent energy released when two celestial bodies finally become one.\n\nWe examine the timeline of this rare stellar collision to understand why the light reached peak brightness in just one week. Observing these distant phenomena helps clarify the life cycles of stars and the unpredictable nature of deep space activity. Understanding how these massive explosions occur provides a fascinating perspective on the dynamic environment of the Andromeda galaxy.\n\nSubscribe for weekly science breakdowns and let us know: are you surprised by how quickly these massive cosmic mergers can happen?",
       "type": "short",
       "topic": "space",
-      "views": 66,
+      "views": 71,
       "url": "https://www.youtube.com/shorts/1hqiDlP8O-c",
       "thumbnail": "https://i.ytimg.com/vi/1hqiDlP8O-c/hqdefault.jpg",
       "slug": "the-terrifying-moment-a-star-was-consumed"
@@ -110,7 +110,7 @@
       "description": "Public USB charger ports can be a security risk for your phone. Learn how to protect your data from potential malware threats.\n\nThis breakdown explains the reality of juice jacking, a method where malicious hardware targets devices connected to public charging stations. While actual attacks remain rare, understanding the mechanics of how data is transferred through cables helps you make safer choices when you are away from home. Most modern smartphones now require explicit permission to share data, which serves as your first line of defense.\n\nTo keep your information private, we recommend using your own wall outlet or a portable power bank whenever possible. If you must use a public port, always tap don't trust if your device prompts you to share data with an unknown connection. Following these simple habits ensures you can charge your battery without compromising your digital security.\n\nSubscribe for weekly tech breakdowns and let us know: do you carry a portable power bank, or do you rely on public charging stations?",
       "type": "short",
       "topic": "phone",
-      "views": 207,
+      "views": 209,
       "url": "https://www.youtube.com/shorts/WcerpdXA1rY",
       "thumbnail": "https://i.ytimg.com/vi/WcerpdXA1rY/hqdefault.jpg",
       "slug": "why-you-should-never-use-public-usb-chargers"
@@ -175,7 +175,7 @@
       "description": "Noise-canceling headphones use sophisticated technology to block out the world. Learn exactly how they silence ambient noise.\n\nThis breakdown explains the mechanics behind active noise cancellation, where tiny microphones detect incoming sound waves. A chip then processes this data to generate an opposite sound wave, effectively neutralizing background hums. This process is most effective for consistent, low-frequency sounds like airplane engines and fans.\n\nUnderstanding how this sound cancellation works helps clarify the limitations of your gear. While these devices excel at quieting steady drones, they struggle with unpredictable or sharp noises. By learning the physics behind these audio tools, you can better manage your listening environment in noisy spaces.\n\nSubscribe for weekly tech breakdowns and let us know: do you find your headphones effective for focus, or do you prefer total silence?",
       "type": "short",
       "topic": "security",
-      "views": 135,
+      "views": 136,
       "url": "https://www.youtube.com/shorts/XeyCvscQ4FA",
       "thumbnail": "https://i.ytimg.com/vi/XeyCvscQ4FA/hqdefault.jpg",
       "slug": "how-to-make-the-world-go-quiet"
@@ -725,5 +725,5 @@
       "slug": "youre-time-traveling-right-now-heres-the-proof"
     }
   ],
-  "updated": "2026-12-08T23:35:14+00:00"
+  "updated": "2026-12-09T11:26:08+00:00"
 }
