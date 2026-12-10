@@ -31,8 +31,25 @@
       "label": "How it works"
     }
   ],
-  "count": 44,
+  "count": 45,
   "videos": [
+    {
+      "id": "8TBHOmLfEY4",
+      "title": "Would you want a data center in your backyard?",
+      "tags": [
+        "ai",
+        "infrastructure",
+        "questions"
+      ],
+      "published": "2026-12-10T12:00:01+00:00",
+      "description": "AI data centers are consuming massive amounts of power, causing electricity bills to rise as demand surges on the national grid.\n\nThis breakdown explains how the rapid growth of artificial intelligence infrastructure is impacting energy costs across 13 states. We examine how grid watchdogs attribute nearly half of recent price increases to the energy needs of these facilities, which operate with a power demand equivalent to that of a small city.\n\nUnderstanding the economics of the modern electrical grid helps clarify why consumers are seeing higher rates on their monthly power bill. We look at how future power prices have surged tenfold in just two years, providing a clearer picture of the tension between technological expansion and utility costs.\n\nSubscribe for weekly tech breakdowns and let us know: are you seeing a noticeable increase in your monthly energy costs lately?",
+      "type": "short",
+      "topic": "ai",
+      "views": 5,
+      "url": "https://www.youtube.com/shorts/8TBHOmLfEY4",
+      "thumbnail": "https://i.ytimg.com/vi/8TBHOmLfEY4/hqdefault.jpg",
+      "slug": "would-you-want-a-data-center-in-your-backyard"
+    },
     {
       "id": "UWt6kXNRib8",
       "title": "What Is Hiding in the Rocks of Mars? 🔴",
@@ -45,7 +62,7 @@
       "description": "NASA's Perseverance rover has identified complex organic carbon in Martian rocks, providing new clues about potential mars life. \n\nThis breakdown covers the latest findings from the Perseverance mission, specifically the discovery of organic building blocks within mudstone samples. While these compounds can form through non-biological processes, they represent a critical step in our search for evidence of past environments on the planet. We examine the chemical signatures detected and why scientists need to return these samples to Earth for definitive testing.\n\nTo date, the rover has successfully sealed 33 sample tubes containing various rock specimens. Analyzing this material is essential for determining whether the carbon origin is biological or geological. By looking at how these missions operate, we can better understand the rigorous methods required to confirm if Mars ever hosted biological activity.\n\nSubscribe for weekly science breakdowns and let us know: do you think the samples will reveal evidence of ancient life once they reach Earth?",
       "type": "short",
       "topic": "space",
-      "views": 951,
+      "views": 956,
       "url": "https://www.youtube.com/shorts/UWt6kXNRib8",
       "thumbnail": "https://i.ytimg.com/vi/UWt6kXNRib8/hqdefault.jpg",
       "slug": "what-is-hiding-in-the-rocks-of-mars"
@@ -61,7 +78,7 @@
       "description": "A newly discovered star named Siwarha explains the mysterious dimming cycle of Betelgeuse. Learn how this interaction works.\n\nAstronomers have identified a companion star, Siwarha, orbiting the red supergiant Betelgeuse. This breakdown explains how Siwarha plows through the outer atmosphere of the larger star, creating a trail of gas that accounts for the dimming observed over the last six years. Understanding this orbital dance provides clarity on why the star fluctuates in brightness and what it means for its future evolution.\n\nBeyond current observations, this discovery offers insights into the ultimate fate of Betelgeuse. As the companion star influences the structure of the red supergiant, researchers believe the interaction may accelerate the timeline toward a potential supernova. We examine the mechanics of this stellar relationship to provide a clearer picture of how binary systems influence the life cycles of massive stars.\n\nSubscribe for weekly science breakdowns and let us know: were you surprised to learn that a hidden star is responsible for the dimming of Betelgeuse?",
       "type": "short",
       "topic": "space",
-      "views": 145,
+      "views": 161,
       "url": "https://www.youtube.com/shorts/O3NMIaq99sE",
       "thumbnail": "https://i.ytimg.com/vi/O3NMIaq99sE/hqdefault.jpg",
       "slug": "did-we-just-find-betelgeuses-secret-partner"
@@ -94,7 +111,7 @@
       "description": "Drone delivery is moving from concept to reality as new technology allows packages to travel 10 miles in just 10 minutes. Learn how these systems navigate and drop off items safely.\n\nThis breakdown explains the mechanics behind autonomous package transport, detailing how a drone launches from a store and hovers precisely over a delivery location. By using a cable-based lowering system, the vehicle can steer items directly into a customer's yard, minimizing the need for manual handling. We look at how these flight systems maintain stability during the final drop-off phase to ensure accuracy.\n\nInvestment in the sector is growing rapidly, with companies like Zipline securing significant funding to expand their logistics networks. Understanding the path of a delivery drone reveals how this technology overcomes the challenges of last-mile transport. We examine the current state of these autonomous fleets to see how they are reshaping modern distribution.\n\nSubscribe for weekly tech breakdowns and let us know: would you trust an autonomous vehicle to drop a package in your yard?",
       "type": "short",
       "topic": "how",
-      "views": 120,
+      "views": 123,
       "url": "https://www.youtube.com/shorts/cdTjUOEI0D8",
       "thumbnail": "https://i.ytimg.com/vi/cdTjUOEI0D8/hqdefault.jpg",
       "slug": "is-this-the-end-of-delivery-drivers"
@@ -127,7 +144,7 @@
       "description": "Public USB charger ports can be a security risk for your phone. Learn how to protect your data from potential malware threats.\n\nThis breakdown explains the reality of juice jacking, a method where malicious hardware targets devices connected to public charging stations. While actual attacks remain rare, understanding the mechanics of how data is transferred through cables helps you make safer choices when you are away from home. Most modern smartphones now require explicit permission to share data, which serves as your first line of defense.\n\nTo keep your information private, we recommend using your own wall outlet or a portable power bank whenever possible. If you must use a public port, always tap don't trust if your device prompts you to share data with an unknown connection. Following these simple habits ensures you can charge your battery without compromising your digital security.\n\nSubscribe for weekly tech breakdowns and let us know: do you carry a portable power bank, or do you rely on public charging stations?",
       "type": "short",
       "topic": "phone",
-      "views": 209,
+      "views": 210,
       "url": "https://www.youtube.com/shorts/WcerpdXA1rY",
       "thumbnail": "https://i.ytimg.com/vi/WcerpdXA1rY/hqdefault.jpg",
       "slug": "why-you-should-never-use-public-usb-chargers"
@@ -742,5 +759,5 @@
       "slug": "youre-time-traveling-right-now-heres-the-proof"
     }
   ],
-  "updated": "2026-12-10T03:04:44+00:00"
+  "updated": "2026-12-10T18:15:00+00:00"
 }
