@@ -31,8 +31,25 @@
       "label": "How it works"
     }
   ],
-  "count": 43,
+  "count": 44,
   "videos": [
+    {
+      "id": "UWt6kXNRib8",
+      "title": "What Is Hiding in the Rocks of Mars? 🔴",
+      "tags": [
+        "space",
+        "mars",
+        "discovery"
+      ],
+      "published": "2026-12-09T12:00:20+00:00",
+      "description": "NASA's Perseverance rover has identified complex organic carbon in Martian rocks, providing new clues about potential mars life. \n\nThis breakdown covers the latest findings from the Perseverance mission, specifically the discovery of organic building blocks within mudstone samples. While these compounds can form through non-biological processes, they represent a critical step in our search for evidence of past environments on the planet. We examine the chemical signatures detected and why scientists need to return these samples to Earth for definitive testing.\n\nTo date, the rover has successfully sealed 33 sample tubes containing various rock specimens. Analyzing this material is essential for determining whether the carbon origin is biological or geological. By looking at how these missions operate, we can better understand the rigorous methods required to confirm if Mars ever hosted biological activity.\n\nSubscribe for weekly science breakdowns and let us know: do you think the samples will reveal evidence of ancient life once they reach Earth?",
+      "type": "short",
+      "topic": "space",
+      "views": 951,
+      "url": "https://www.youtube.com/shorts/UWt6kXNRib8",
+      "thumbnail": "https://i.ytimg.com/vi/UWt6kXNRib8/hqdefault.jpg",
+      "slug": "what-is-hiding-in-the-rocks-of-mars"
+    },
     {
       "id": "O3NMIaq99sE",
       "title": "Did We Just Find Betelgeuse's Secret Partner?",
@@ -44,7 +61,7 @@
       "description": "A newly discovered star named Siwarha explains the mysterious dimming cycle of Betelgeuse. Learn how this interaction works.\n\nAstronomers have identified a companion star, Siwarha, orbiting the red supergiant Betelgeuse. This breakdown explains how Siwarha plows through the outer atmosphere of the larger star, creating a trail of gas that accounts for the dimming observed over the last six years. Understanding this orbital dance provides clarity on why the star fluctuates in brightness and what it means for its future evolution.\n\nBeyond current observations, this discovery offers insights into the ultimate fate of Betelgeuse. As the companion star influences the structure of the red supergiant, researchers believe the interaction may accelerate the timeline toward a potential supernova. We examine the mechanics of this stellar relationship to provide a clearer picture of how binary systems influence the life cycles of massive stars.\n\nSubscribe for weekly science breakdowns and let us know: were you surprised to learn that a hidden star is responsible for the dimming of Betelgeuse?",
       "type": "short",
       "topic": "space",
-      "views": 113,
+      "views": 145,
       "url": "https://www.youtube.com/shorts/O3NMIaq99sE",
       "thumbnail": "https://i.ytimg.com/vi/O3NMIaq99sE/hqdefault.jpg",
       "slug": "did-we-just-find-betelgeuses-secret-partner"
@@ -60,7 +77,7 @@
       "description": "Astronomers recently captured a star merger in the Andromeda galaxy, witnessing a cosmic event that ended in a massive eruption.\n\nThis breakdown explains how a star grew over seven years before colliding with a smaller companion during seven orbits. By documenting this process with the James Webb Space Telescope, researchers have gained a clearer look at how stellar systems evolve and the violent energy released when two celestial bodies finally become one.\n\nWe examine the timeline of this rare stellar collision to understand why the light reached peak brightness in just one week. Observing these distant phenomena helps clarify the life cycles of stars and the unpredictable nature of deep space activity. Understanding how these massive explosions occur provides a fascinating perspective on the dynamic environment of the Andromeda galaxy.\n\nSubscribe for weekly science breakdowns and let us know: are you surprised by how quickly these massive cosmic mergers can happen?",
       "type": "short",
       "topic": "space",
-      "views": 71,
+      "views": 72,
       "url": "https://www.youtube.com/shorts/1hqiDlP8O-c",
       "thumbnail": "https://i.ytimg.com/vi/1hqiDlP8O-c/hqdefault.jpg",
       "slug": "the-terrifying-moment-a-star-was-consumed"
@@ -93,7 +110,7 @@
       "description": "The Artemis II rocket launch punched a massive hole in the ionosphere. Learn how this event disrupted GPS navigation signals.\n\nWhen a powerful rocket ascends, the exhaust plume can create temporary openings in the ionosphere, the layer of our atmosphere filled with charged particles. Researchers in Taiwan utilized a network of GPS stations to map these disturbances, discovering that the resulting streaks were significantly larger than any previously recorded observations. \n\nThis breakdown explores the mechanics of how human-made space flight creates a temporary atmospheric anomaly. While the scale of the impact is vast, we examine why the ionosphere is capable of healing itself within a few hours. Understanding these interactions is critical as we increase the frequency of launches and rely more heavily on precise satellite positioning for daily technology.\n\nSubscribe for weekly science breakdowns and let us know: were you aware that rocket launches could have a measurable impact on global atmospheric conditions?",
       "type": "short",
       "topic": "space",
-      "views": 268,
+      "views": 269,
       "url": "https://www.youtube.com/shorts/ons1hUItmYw",
       "thumbnail": "https://i.ytimg.com/vi/ons1hUItmYw/hqdefault.jpg",
       "slug": "the-ionosphere-isnt-supposed-to-look-like-this"
@@ -725,5 +742,5 @@
       "slug": "youre-time-traveling-right-now-heres-the-proof"
     }
   ],
-  "updated": "2026-12-09T11:26:08+00:00"
+  "updated": "2026-12-10T03:04:44+00:00"
 }
