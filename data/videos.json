@@ -31,8 +31,24 @@
       "label": "How it works"
     }
   ],
-  "count": 45,
+  "count": 46,
   "videos": [
+    {
+      "id": "rkmWZVbdD48",
+      "title": "How To Survive The Coming AI Bubble Burst",
+      "tags": [
+        "finance",
+        "money"
+      ],
+      "published": "2026-12-11T12:00:38+00:00",
+      "description": "Are we currently in an AI bubble? This breakdown examines recent market volatility and the reality behind massive tech spending.\n\nTech giants are pouring billions into data centers, yet critics are raising alarms that these investments lack the necessary returns to justify the current valuation. By analyzing the recent one-day drop in the NASDAQ and NVIDIA stock price, we can see why investors are drawing comparisons to the dot-com bubble. Understanding these market cycles is essential for anyone trying to decipher whether the industry is facing a temporary correction or a deeper structural failure.\n\nWe look at the disconnect between capital expenditure and revenue growth to provide a clearer picture of the current economic climate. Whether you are tracking tech stocks or simply interested in the future of the industry, this analysis clarifies the risks involved in today's landscape. Monitoring these trends helps explain why market sentiment remains so fragile as companies rush to scale their infrastructure.\n\nSubscribe for weekly tech breakdowns and let us know: do you believe the current investment in artificial intelligence is sustainable, or are we heading toward a market crash?",
+      "type": "short",
+      "topic": "ai",
+      "views": 28,
+      "url": "https://www.youtube.com/shorts/rkmWZVbdD48",
+      "thumbnail": "https://i.ytimg.com/vi/rkmWZVbdD48/hqdefault.jpg",
+      "slug": "how-to-survive-the-coming-ai-bubble-burst"
+    },
     {
       "id": "8TBHOmLfEY4",
       "title": "Would you want a data center in your backyard?",
@@ -45,7 +61,7 @@
       "description": "AI data centers are consuming massive amounts of power, causing electricity bills to rise as demand surges on the national grid.\n\nThis breakdown explains how the rapid growth of artificial intelligence infrastructure is impacting energy costs across 13 states. We examine how grid watchdogs attribute nearly half of recent price increases to the energy needs of these facilities, which operate with a power demand equivalent to that of a small city.\n\nUnderstanding the economics of the modern electrical grid helps clarify why consumers are seeing higher rates on their monthly power bill. We look at how future power prices have surged tenfold in just two years, providing a clearer picture of the tension between technological expansion and utility costs.\n\nSubscribe for weekly tech breakdowns and let us know: are you seeing a noticeable increase in your monthly energy costs lately?",
       "type": "short",
       "topic": "ai",
-      "views": 13,
+      "views": 15,
       "url": "https://www.youtube.com/shorts/8TBHOmLfEY4",
       "thumbnail": "https://i.ytimg.com/vi/8TBHOmLfEY4/hqdefault.jpg",
       "slug": "would-you-want-a-data-center-in-your-backyard"
@@ -62,7 +78,7 @@
       "description": "NASA's Perseverance rover has identified complex organic carbon in Martian rocks, providing new clues about potential mars life. \n\nThis breakdown covers the latest findings from the Perseverance mission, specifically the discovery of organic building blocks within mudstone samples. While these compounds can form through non-biological processes, they represent a critical step in our search for evidence of past environments on the planet. We examine the chemical signatures detected and why scientists need to return these samples to Earth for definitive testing.\n\nTo date, the rover has successfully sealed 33 sample tubes containing various rock specimens. Analyzing this material is essential for determining whether the carbon origin is biological or geological. By looking at how these missions operate, we can better understand the rigorous methods required to confirm if Mars ever hosted biological activity.\n\nSubscribe for weekly science breakdowns and let us know: do you think the samples will reveal evidence of ancient life once they reach Earth?",
       "type": "short",
       "topic": "space",
-      "views": 958,
+      "views": 1023,
       "url": "https://www.youtube.com/shorts/UWt6kXNRib8",
       "thumbnail": "https://i.ytimg.com/vi/UWt6kXNRib8/hqdefault.jpg",
       "slug": "what-is-hiding-in-the-rocks-of-mars"
@@ -209,7 +225,7 @@
       "description": "Noise-canceling headphones use sophisticated technology to block out the world. Learn exactly how they silence ambient noise.\n\nThis breakdown explains the mechanics behind active noise cancellation, where tiny microphones detect incoming sound waves. A chip then processes this data to generate an opposite sound wave, effectively neutralizing background hums. This process is most effective for consistent, low-frequency sounds like airplane engines and fans.\n\nUnderstanding how this sound cancellation works helps clarify the limitations of your gear. While these devices excel at quieting steady drones, they struggle with unpredictable or sharp noises. By learning the physics behind these audio tools, you can better manage your listening environment in noisy spaces.\n\nSubscribe for weekly tech breakdowns and let us know: do you find your headphones effective for focus, or do you prefer total silence?",
       "type": "short",
       "topic": "security",
-      "views": 136,
+      "views": 135,
       "url": "https://www.youtube.com/shorts/XeyCvscQ4FA",
       "thumbnail": "https://i.ytimg.com/vi/XeyCvscQ4FA/hqdefault.jpg",
       "slug": "how-to-make-the-world-go-quiet"
@@ -759,5 +775,5 @@
       "slug": "youre-time-traveling-right-now-heres-the-proof"
     }
   ],
-  "updated": "2026-12-11T09:17:07+00:00"
+  "updated": "2026-12-12T02:36:56+00:00"
 }
