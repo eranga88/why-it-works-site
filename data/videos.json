@@ -31,8 +31,38 @@
       "label": "How it works"
     }
   ],
-  "count": 46,
+  "count": 48,
   "videos": [
+    {
+      "id": "GqBVFsUpTOY",
+      "title": "Why Everyone is Talking About GTA 6 Graphics",
+      "tags": [
+        "gta6",
+        "trending",
+        "gaming"
+      ],
+      "published": "2026-12-12T12:00:38+00:00",
+      "description": "GTA 6 graphics achieve near-photorealistic quality through advanced lighting techniques. Learn how the game engine simulates reality.\n\nThis breakdown explains how GTA 6 utilizes ray tracing to simulate the behavior of light by calculating the trajectory of millions of individual rays. By rendering at 1440p, the developers create highly accurate reflections and shadows that make virtual environments difficult to distinguish from real life.\n\nWe examine how these complex lighting calculations push modern hardware to its limits to maintain visual consistency. Understanding how light interacts with textures and surfaces in the game engine provides a clearer picture of why these specific rendering techniques are essential for modern open-world titles.\n\nSubscribe for weekly tech breakdowns and let us know: do you think the current level of graphical fidelity in games is enough to replace live-action footage?",
+      "type": "short",
+      "topic": "how",
+      "views": 396,
+      "url": "https://www.youtube.com/shorts/GqBVFsUpTOY",
+      "thumbnail": "https://i.ytimg.com/vi/GqBVFsUpTOY/hqdefault.jpg",
+      "slug": "why-everyone-is-talking-about-gta-6-graphics"
+    },
+    {
+      "id": "vjM4dgmx3fQ",
+      "title": "can your phone survive venus?",
+      "tags": [],
+      "published": "2026-12-12T08:09:37+00:00",
+      "description": "Find out how long an iPhone would survive on different planets in our solar system. This breakdown explains why Earth devices fail in space environments.\n\nPhones are precision-engineered for Earth, making them vulnerable to the extreme conditions found elsewhere. Mercury presents a destructive lack of air paired with intense heat, while Venus creates an even more hostile environment that would quickly render hardware unusable. Even Mars poses a significant threat with its average temperature of -60 degrees Celsius, which falls well outside the operating range of standard mobile consumer electronics.\n\nBy comparing these planetary extremes to our own, we can see exactly why smartphone engineering is limited to terrestrial use. Understanding the environmental tolerances of our technology clarifies the challenges engineers face when designing for space exploration. We evaluate how heat and atmospheric pressure impact circuitry to show why your device remains strictly an Earth-bound tool.\n\nSubscribe for weekly tech breakdowns and let us know: which planet would you be most curious to see a durability test on?",
+      "type": "video",
+      "topic": "phone",
+      "views": 5,
+      "url": "https://www.youtube.com/watch?v=vjM4dgmx3fQ",
+      "thumbnail": "https://i.ytimg.com/vi/vjM4dgmx3fQ/hqdefault.jpg",
+      "slug": "can-your-phone-survive-venus"
+    },
     {
       "id": "rkmWZVbdD48",
       "title": "How To Survive The Coming AI Bubble Burst",
@@ -44,7 +74,7 @@
       "description": "Are we currently in an AI bubble? This breakdown examines recent market volatility and the reality behind massive tech spending.\n\nTech giants are pouring billions into data centers, yet critics are raising alarms that these investments lack the necessary returns to justify the current valuation. By analyzing the recent one-day drop in the NASDAQ and NVIDIA stock price, we can see why investors are drawing comparisons to the dot-com bubble. Understanding these market cycles is essential for anyone trying to decipher whether the industry is facing a temporary correction or a deeper structural failure.\n\nWe look at the disconnect between capital expenditure and revenue growth to provide a clearer picture of the current economic climate. Whether you are tracking tech stocks or simply interested in the future of the industry, this analysis clarifies the risks involved in today's landscape. Monitoring these trends helps explain why market sentiment remains so fragile as companies rush to scale their infrastructure.\n\nSubscribe for weekly tech breakdowns and let us know: do you believe the current investment in artificial intelligence is sustainable, or are we heading toward a market crash?",
       "type": "short",
       "topic": "ai",
-      "views": 28,
+      "views": 47,
       "url": "https://www.youtube.com/shorts/rkmWZVbdD48",
       "thumbnail": "https://i.ytimg.com/vi/rkmWZVbdD48/hqdefault.jpg",
       "slug": "how-to-survive-the-coming-ai-bubble-burst"
@@ -61,7 +91,7 @@
       "description": "AI data centers are consuming massive amounts of power, causing electricity bills to rise as demand surges on the national grid.\n\nThis breakdown explains how the rapid growth of artificial intelligence infrastructure is impacting energy costs across 13 states. We examine how grid watchdogs attribute nearly half of recent price increases to the energy needs of these facilities, which operate with a power demand equivalent to that of a small city.\n\nUnderstanding the economics of the modern electrical grid helps clarify why consumers are seeing higher rates on their monthly power bill. We look at how future power prices have surged tenfold in just two years, providing a clearer picture of the tension between technological expansion and utility costs.\n\nSubscribe for weekly tech breakdowns and let us know: are you seeing a noticeable increase in your monthly energy costs lately?",
       "type": "short",
       "topic": "ai",
-      "views": 15,
+      "views": 16,
       "url": "https://www.youtube.com/shorts/8TBHOmLfEY4",
       "thumbnail": "https://i.ytimg.com/vi/8TBHOmLfEY4/hqdefault.jpg",
       "slug": "would-you-want-a-data-center-in-your-backyard"
@@ -78,7 +108,7 @@
       "description": "NASA's Perseverance rover has identified complex organic carbon in Martian rocks, providing new clues about potential mars life. \n\nThis breakdown covers the latest findings from the Perseverance mission, specifically the discovery of organic building blocks within mudstone samples. While these compounds can form through non-biological processes, they represent a critical step in our search for evidence of past environments on the planet. We examine the chemical signatures detected and why scientists need to return these samples to Earth for definitive testing.\n\nTo date, the rover has successfully sealed 33 sample tubes containing various rock specimens. Analyzing this material is essential for determining whether the carbon origin is biological or geological. By looking at how these missions operate, we can better understand the rigorous methods required to confirm if Mars ever hosted biological activity.\n\nSubscribe for weekly science breakdowns and let us know: do you think the samples will reveal evidence of ancient life once they reach Earth?",
       "type": "short",
       "topic": "space",
-      "views": 1023,
+      "views": 1024,
       "url": "https://www.youtube.com/shorts/UWt6kXNRib8",
       "thumbnail": "https://i.ytimg.com/vi/UWt6kXNRib8/hqdefault.jpg",
       "slug": "what-is-hiding-in-the-rocks-of-mars"
@@ -775,5 +805,5 @@
       "slug": "youre-time-traveling-right-now-heres-the-proof"
     }
   ],
-  "updated": "2026-12-12T02:36:56+00:00"
+  "updated": "2026-12-12T18:16:49+00:00"
 }
