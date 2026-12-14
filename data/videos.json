@@ -45,7 +45,7 @@
       "description": "GTA 6 graphics achieve near-photorealistic quality through advanced lighting techniques. Learn how the game engine simulates reality.\n\nThis breakdown explains how GTA 6 utilizes ray tracing to simulate the behavior of light by calculating the trajectory of millions of individual rays. By rendering at 1440p, the developers create highly accurate reflections and shadows that make virtual environments difficult to distinguish from real life.\n\nWe examine how these complex lighting calculations push modern hardware to its limits to maintain visual consistency. Understanding how light interacts with textures and surfaces in the game engine provides a clearer picture of why these specific rendering techniques are essential for modern open-world titles.\n\nSubscribe for weekly tech breakdowns and let us know: do you think the current level of graphical fidelity in games is enough to replace live-action footage?",
       "type": "short",
       "topic": "how",
-      "views": 1099,
+      "views": 1169,
       "url": "https://www.youtube.com/shorts/GqBVFsUpTOY",
       "thumbnail": "https://i.ytimg.com/vi/GqBVFsUpTOY/hqdefault.jpg",
       "slug": "why-everyone-is-talking-about-gta-6-graphics"
@@ -140,7 +140,7 @@
       "description": "Astronomers recently captured a star merger in the Andromeda galaxy, witnessing a cosmic event that ended in a massive eruption.\n\nThis breakdown explains how a star grew over seven years before colliding with a smaller companion during seven orbits. By documenting this process with the James Webb Space Telescope, researchers have gained a clearer look at how stellar systems evolve and the violent energy released when two celestial bodies finally become one.\n\nWe examine the timeline of this rare stellar collision to understand why the light reached peak brightness in just one week. Observing these distant phenomena helps clarify the life cycles of stars and the unpredictable nature of deep space activity. Understanding how these massive explosions occur provides a fascinating perspective on the dynamic environment of the Andromeda galaxy.\n\nSubscribe for weekly science breakdowns and let us know: are you surprised by how quickly these massive cosmic mergers can happen?",
       "type": "short",
       "topic": "space",
-      "views": 80,
+      "views": 83,
       "url": "https://www.youtube.com/shorts/1hqiDlP8O-c",
       "thumbnail": "https://i.ytimg.com/vi/1hqiDlP8O-c/hqdefault.jpg",
       "slug": "the-terrifying-moment-a-star-was-consumed"
@@ -805,5 +805,5 @@
       "slug": "youre-time-traveling-right-now-heres-the-proof"
     }
   ],
-  "updated": "2026-12-14T00:56:21+00:00"
+  "updated": "2026-12-14T19:19:29+00:00"
 }
