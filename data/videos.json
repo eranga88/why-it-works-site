@@ -58,7 +58,7 @@
       "description": "Find out how long an iPhone would survive on different planets in our solar system. This breakdown explains why Earth devices fail in space environments.\n\nPhones are precision-engineered for Earth, making them vulnerable to the extreme conditions found elsewhere. Mercury presents a destructive lack of air paired with intense heat, while Venus creates an even more hostile environment that would quickly render hardware unusable. Even Mars poses a significant threat with its average temperature of -60 degrees Celsius, which falls well outside the operating range of standard mobile consumer electronics.\n\nBy comparing these planetary extremes to our own, we can see exactly why smartphone engineering is limited to terrestrial use. Understanding the environmental tolerances of our technology clarifies the challenges engineers face when designing for space exploration. We evaluate how heat and atmospheric pressure impact circuitry to show why your device remains strictly an Earth-bound tool.\n\nSubscribe for weekly tech breakdowns and let us know: which planet would you be most curious to see a durability test on?",
       "type": "video",
       "topic": "phone",
-      "views": 7,
+      "views": 8,
       "url": "https://www.youtube.com/watch?v=vjM4dgmx3fQ",
       "thumbnail": "https://i.ytimg.com/vi/vjM4dgmx3fQ/hqdefault.jpg",
       "slug": "can-your-phone-survive-venus"
@@ -108,7 +108,7 @@
       "description": "NASA's Perseverance rover has identified complex organic carbon in Martian rocks, providing new clues about potential mars life. \n\nThis breakdown covers the latest findings from the Perseverance mission, specifically the discovery of organic building blocks within mudstone samples. While these compounds can form through non-biological processes, they represent a critical step in our search for evidence of past environments on the planet. We examine the chemical signatures detected and why scientists need to return these samples to Earth for definitive testing.\n\nTo date, the rover has successfully sealed 33 sample tubes containing various rock specimens. Analyzing this material is essential for determining whether the carbon origin is biological or geological. By looking at how these missions operate, we can better understand the rigorous methods required to confirm if Mars ever hosted biological activity.\n\nSubscribe for weekly science breakdowns and let us know: do you think the samples will reveal evidence of ancient life once they reach Earth?",
       "type": "short",
       "topic": "space",
-      "views": 1028,
+      "views": 1033,
       "url": "https://www.youtube.com/shorts/UWt6kXNRib8",
       "thumbnail": "https://i.ytimg.com/vi/UWt6kXNRib8/hqdefault.jpg",
       "slug": "what-is-hiding-in-the-rocks-of-mars"
@@ -140,7 +140,7 @@
       "description": "Astronomers recently captured a star merger in the Andromeda galaxy, witnessing a cosmic event that ended in a massive eruption.\n\nThis breakdown explains how a star grew over seven years before colliding with a smaller companion during seven orbits. By documenting this process with the James Webb Space Telescope, researchers have gained a clearer look at how stellar systems evolve and the violent energy released when two celestial bodies finally become one.\n\nWe examine the timeline of this rare stellar collision to understand why the light reached peak brightness in just one week. Observing these distant phenomena helps clarify the life cycles of stars and the unpredictable nature of deep space activity. Understanding how these massive explosions occur provides a fascinating perspective on the dynamic environment of the Andromeda galaxy.\n\nSubscribe for weekly science breakdowns and let us know: are you surprised by how quickly these massive cosmic mergers can happen?",
       "type": "short",
       "topic": "space",
-      "views": 83,
+      "views": 85,
       "url": "https://www.youtube.com/shorts/1hqiDlP8O-c",
       "thumbnail": "https://i.ytimg.com/vi/1hqiDlP8O-c/hqdefault.jpg",
       "slug": "the-terrifying-moment-a-star-was-consumed"
@@ -805,5 +805,5 @@
       "slug": "youre-time-traveling-right-now-heres-the-proof"
     }
   ],
-  "updated": "2026-12-14T19:19:29+00:00"
+  "updated": "2026-12-15T15:27:12+00:00"
 }
