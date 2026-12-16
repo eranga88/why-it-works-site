@@ -45,7 +45,7 @@
       "description": "GTA 6 graphics achieve near-photorealistic quality through advanced lighting techniques. Learn how the game engine simulates reality.\n\nThis breakdown explains how GTA 6 utilizes ray tracing to simulate the behavior of light by calculating the trajectory of millions of individual rays. By rendering at 1440p, the developers create highly accurate reflections and shadows that make virtual environments difficult to distinguish from real life.\n\nWe examine how these complex lighting calculations push modern hardware to its limits to maintain visual consistency. Understanding how light interacts with textures and surfaces in the game engine provides a clearer picture of why these specific rendering techniques are essential for modern open-world titles.\n\nSubscribe for weekly tech breakdowns and let us know: do you think the current level of graphical fidelity in games is enough to replace live-action footage?",
       "type": "short",
       "topic": "how",
-      "views": 1169,
+      "views": 1170,
       "url": "https://www.youtube.com/shorts/GqBVFsUpTOY",
       "thumbnail": "https://i.ytimg.com/vi/GqBVFsUpTOY/hqdefault.jpg",
       "slug": "why-everyone-is-talking-about-gta-6-graphics"
@@ -108,7 +108,7 @@
       "description": "NASA's Perseverance rover has identified complex organic carbon in Martian rocks, providing new clues about potential mars life. \n\nThis breakdown covers the latest findings from the Perseverance mission, specifically the discovery of organic building blocks within mudstone samples. While these compounds can form through non-biological processes, they represent a critical step in our search for evidence of past environments on the planet. We examine the chemical signatures detected and why scientists need to return these samples to Earth for definitive testing.\n\nTo date, the rover has successfully sealed 33 sample tubes containing various rock specimens. Analyzing this material is essential for determining whether the carbon origin is biological or geological. By looking at how these missions operate, we can better understand the rigorous methods required to confirm if Mars ever hosted biological activity.\n\nSubscribe for weekly science breakdowns and let us know: do you think the samples will reveal evidence of ancient life once they reach Earth?",
       "type": "short",
       "topic": "space",
-      "views": 1033,
+      "views": 1034,
       "url": "https://www.youtube.com/shorts/UWt6kXNRib8",
       "thumbnail": "https://i.ytimg.com/vi/UWt6kXNRib8/hqdefault.jpg",
       "slug": "what-is-hiding-in-the-rocks-of-mars"
@@ -805,5 +805,5 @@
       "slug": "youre-time-traveling-right-now-heres-the-proof"
     }
   ],
-  "updated": "2026-12-15T15:27:12+00:00"
+  "updated": "2026-12-16T08:36:06+00:00"
 }
