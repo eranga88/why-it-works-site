@@ -41,7 +41,7 @@
       "description": "We are counting down 15 dumbest phone features that prove not every experimental design succeeds in the mobile market.\n\nThis breakdown covers the most outlandish and poorly conceived hardware choices in mobile history. From the awkward sideways talk orientation of the Nokia N-Gage to the failed experiment of the LG G5 modular design, we examine why these mobile technology blunders struggled to gain traction with consumers. \n\nWe also look at the financial consequences of these manufacturing risks, including the Amazon Fire Phone, which resulted in a massive $170 million write-off. By reviewing these failed mobile gadgets, you can better understand the thin line between bold innovation and expensive engineering mistakes.\n\nSubscribe for weekly tech breakdowns and let us know: which of these designs do you remember seeing in person?",
       "type": "video",
       "topic": "phone",
-      "views": 0,
+      "views": 15,
       "url": "https://www.youtube.com/watch?v=gyyqbSsnEUY",
       "thumbnail": "https://i.ytimg.com/vi/gyyqbSsnEUY/hqdefault.jpg",
       "slug": "the-15-worst-tech-features-that-killed-their-phones"
@@ -153,7 +153,7 @@
       "description": "Astronomers recently captured a star merger in the Andromeda galaxy, witnessing a cosmic event that ended in a massive eruption.\n\nThis breakdown explains how a star grew over seven years before colliding with a smaller companion during seven orbits. By documenting this process with the James Webb Space Telescope, researchers have gained a clearer look at how stellar systems evolve and the violent energy released when two celestial bodies finally become one.\n\nWe examine the timeline of this rare stellar collision to understand why the light reached peak brightness in just one week. Observing these distant phenomena helps clarify the life cycles of stars and the unpredictable nature of deep space activity. Understanding how these massive explosions occur provides a fascinating perspective on the dynamic environment of the Andromeda galaxy.\n\nSubscribe for weekly science breakdowns and let us know: are you surprised by how quickly these massive cosmic mergers can happen?",
       "type": "short",
       "topic": "space",
-      "views": 85,
+      "views": 86,
       "url": "https://www.youtube.com/shorts/1hqiDlP8O-c",
       "thumbnail": "https://i.ytimg.com/vi/1hqiDlP8O-c/hqdefault.jpg",
       "slug": "the-terrifying-moment-a-star-was-consumed"
@@ -818,5 +818,5 @@
       "slug": "youre-time-traveling-right-now-heres-the-proof"
     }
   ],
-  "updated": "2026-12-17T01:47:07+00:00"
+  "updated": "2026-12-17T09:53:48+00:00"
 }
