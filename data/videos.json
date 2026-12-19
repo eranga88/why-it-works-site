@@ -41,7 +41,7 @@
       "description": "We are counting down 15 dumbest phone features that prove not every experimental design succeeds in the mobile market.\n\nThis breakdown covers the most outlandish and poorly conceived hardware choices in mobile history. From the awkward sideways talk orientation of the Nokia N-Gage to the failed experiment of the LG G5 modular design, we examine why these mobile technology blunders struggled to gain traction with consumers. \n\nWe also look at the financial consequences of these manufacturing risks, including the Amazon Fire Phone, which resulted in a massive $170 million write-off. By reviewing these failed mobile gadgets, you can better understand the thin line between bold innovation and expensive engineering mistakes.\n\nSubscribe for weekly tech breakdowns and let us know: which of these designs do you remember seeing in person?",
       "type": "video",
       "topic": "phone",
-      "views": 76,
+      "views": 86,
       "url": "https://www.youtube.com/watch?v=gyyqbSsnEUY",
       "thumbnail": "https://i.ytimg.com/vi/gyyqbSsnEUY/hqdefault.jpg",
       "slug": "the-15-worst-tech-features-that-killed-their-phones"
@@ -58,7 +58,7 @@
       "description": "GTA 6 graphics achieve near-photorealistic quality through advanced lighting techniques. Learn how the game engine simulates reality.\n\nThis breakdown explains how GTA 6 utilizes ray tracing to simulate the behavior of light by calculating the trajectory of millions of individual rays. By rendering at 1440p, the developers create highly accurate reflections and shadows that make virtual environments difficult to distinguish from real life.\n\nWe examine how these complex lighting calculations push modern hardware to its limits to maintain visual consistency. Understanding how light interacts with textures and surfaces in the game engine provides a clearer picture of why these specific rendering techniques are essential for modern open-world titles.\n\nSubscribe for weekly tech breakdowns and let us know: do you think the current level of graphical fidelity in games is enough to replace live-action footage?",
       "type": "short",
       "topic": "how",
-      "views": 1170,
+      "views": 1171,
       "url": "https://www.youtube.com/shorts/GqBVFsUpTOY",
       "thumbnail": "https://i.ytimg.com/vi/GqBVFsUpTOY/hqdefault.jpg",
       "slug": "why-everyone-is-talking-about-gta-6-graphics"
@@ -818,5 +818,5 @@
       "slug": "youre-time-traveling-right-now-heres-the-proof"
     }
   ],
-  "updated": "2026-12-19T00:31:07+00:00"
+  "updated": "2026-12-19T09:15:02+00:00"
 }
