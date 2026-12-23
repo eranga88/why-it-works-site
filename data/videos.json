@@ -186,7 +186,7 @@
       "description": "The Artemis II rocket launch punched a massive hole in the ionosphere. Learn how this event disrupted GPS navigation signals.\n\nWhen a powerful rocket ascends, the exhaust plume can create temporary openings in the ionosphere, the layer of our atmosphere filled with charged particles. Researchers in Taiwan utilized a network of GPS stations to map these disturbances, discovering that the resulting streaks were significantly larger than any previously recorded observations. \n\nThis breakdown explores the mechanics of how human-made space flight creates a temporary atmospheric anomaly. While the scale of the impact is vast, we examine why the ionosphere is capable of healing itself within a few hours. Understanding these interactions is critical as we increase the frequency of launches and rely more heavily on precise satellite positioning for daily technology.\n\nSubscribe for weekly science breakdowns and let us know: were you aware that rocket launches could have a measurable impact on global atmospheric conditions?",
       "type": "short",
       "topic": "space",
-      "views": 269,
+      "views": 270,
       "url": "https://www.youtube.com/shorts/ons1hUItmYw",
       "thumbnail": "https://i.ytimg.com/vi/ons1hUItmYw/hqdefault.jpg",
       "slug": "the-ionosphere-isnt-supposed-to-look-like-this"
@@ -818,5 +818,5 @@
       "slug": "youre-time-traveling-right-now-heres-the-proof"
     }
   ],
-  "updated": "2026-12-22T02:41:03+00:00"
+  "updated": "2026-12-23T01:25:05+00:00"
 }
