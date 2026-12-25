@@ -71,7 +71,7 @@
       "description": "Find out how long an iPhone would survive on different planets in our solar system. This breakdown explains why Earth devices fail in space environments.\n\nPhones are precision-engineered for Earth, making them vulnerable to the extreme conditions found elsewhere. Mercury presents a destructive lack of air paired with intense heat, while Venus creates an even more hostile environment that would quickly render hardware unusable. Even Mars poses a significant threat with its average temperature of -60 degrees Celsius, which falls well outside the operating range of standard mobile consumer electronics.\n\nBy comparing these planetary extremes to our own, we can see exactly why smartphone engineering is limited to terrestrial use. Understanding the environmental tolerances of our technology clarifies the challenges engineers face when designing for space exploration. We evaluate how heat and atmospheric pressure impact circuitry to show why your device remains strictly an Earth-bound tool.\n\nSubscribe for weekly tech breakdowns and let us know: which planet would you be most curious to see a durability test on?",
       "type": "video",
       "topic": "phone",
-      "views": 11,
+      "views": 12,
       "url": "https://www.youtube.com/watch?v=vjM4dgmx3fQ",
       "thumbnail": "https://i.ytimg.com/vi/vjM4dgmx3fQ/hqdefault.jpg",
       "slug": "can-your-phone-survive-venus"
@@ -818,5 +818,5 @@
       "slug": "youre-time-traveling-right-now-heres-the-proof"
     }
   ],
-  "updated": "2026-12-25T01:21:24+00:00"
+  "updated": "2026-12-25T18:44:15+00:00"
 }
