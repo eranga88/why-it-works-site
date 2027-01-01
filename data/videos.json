@@ -137,7 +137,7 @@
       "description": "A newly discovered star named Siwarha explains the mysterious dimming cycle of Betelgeuse. Learn how this interaction works.\n\nAstronomers have identified a companion star, Siwarha, orbiting the red supergiant Betelgeuse. This breakdown explains how Siwarha plows through the outer atmosphere of the larger star, creating a trail of gas that accounts for the dimming observed over the last six years. Understanding this orbital dance provides clarity on why the star fluctuates in brightness and what it means for its future evolution.\n\nBeyond current observations, this discovery offers insights into the ultimate fate of Betelgeuse. As the companion star influences the structure of the red supergiant, researchers believe the interaction may accelerate the timeline toward a potential supernova. We examine the mechanics of this stellar relationship to provide a clearer picture of how binary systems influence the life cycles of massive stars.\n\nSubscribe for weekly science breakdowns and let us know: were you surprised to learn that a hidden star is responsible for the dimming of Betelgeuse?",
       "type": "short",
       "topic": "space",
-      "views": 164,
+      "views": 165,
       "url": "https://www.youtube.com/shorts/O3NMIaq99sE",
       "thumbnail": "https://i.ytimg.com/vi/O3NMIaq99sE/hqdefault.jpg",
       "slug": "did-we-just-find-betelgeuses-secret-partner"
@@ -186,7 +186,7 @@
       "description": "The Artemis II rocket launch punched a massive hole in the ionosphere. Learn how this event disrupted GPS navigation signals.\n\nWhen a powerful rocket ascends, the exhaust plume can create temporary openings in the ionosphere, the layer of our atmosphere filled with charged particles. Researchers in Taiwan utilized a network of GPS stations to map these disturbances, discovering that the resulting streaks were significantly larger than any previously recorded observations. \n\nThis breakdown explores the mechanics of how human-made space flight creates a temporary atmospheric anomaly. While the scale of the impact is vast, we examine why the ionosphere is capable of healing itself within a few hours. Understanding these interactions is critical as we increase the frequency of launches and rely more heavily on precise satellite positioning for daily technology.\n\nSubscribe for weekly science breakdowns and let us know: were you aware that rocket launches could have a measurable impact on global atmospheric conditions?",
       "type": "short",
       "topic": "space",
-      "views": 277,
+      "views": 278,
       "url": "https://www.youtube.com/shorts/ons1hUItmYw",
       "thumbnail": "https://i.ytimg.com/vi/ons1hUItmYw/hqdefault.jpg",
       "slug": "the-ionosphere-isnt-supposed-to-look-like-this"
@@ -203,7 +203,7 @@
       "description": "Public USB charger ports can be a security risk for your phone. Learn how to protect your data from potential malware threats.\n\nThis breakdown explains the reality of juice jacking, a method where malicious hardware targets devices connected to public charging stations. While actual attacks remain rare, understanding the mechanics of how data is transferred through cables helps you make safer choices when you are away from home. Most modern smartphones now require explicit permission to share data, which serves as your first line of defense.\n\nTo keep your information private, we recommend using your own wall outlet or a portable power bank whenever possible. If you must use a public port, always tap don't trust if your device prompts you to share data with an unknown connection. Following these simple habits ensures you can charge your battery without compromising your digital security.\n\nSubscribe for weekly tech breakdowns and let us know: do you carry a portable power bank, or do you rely on public charging stations?",
       "type": "short",
       "topic": "phone",
-      "views": 210,
+      "views": 211,
       "url": "https://www.youtube.com/shorts/WcerpdXA1rY",
       "thumbnail": "https://i.ytimg.com/vi/WcerpdXA1rY/hqdefault.jpg",
       "slug": "why-you-should-never-use-public-usb-chargers"
@@ -235,7 +235,7 @@
       "description": "Falling into a black hole results in different fates depending on the size of the object. Learn how gravity impacts your journey.\n\nThis breakdown explains the physics behind what happens when an object crosses the event horizon. We differentiate between small and supermassive black holes to show why the experience varies significantly. Smaller objects encounter extreme tidal forces that lead to spaghettification, a process where intense gravity stretches matter into thin strands.\n\nIn contrast, falling into a supermassive black hole is a gentler experience at the edge. From the perspective of an external observer, you would appear to freeze in time rather than being instantly crushed. Understanding these distinct gravitational effects helps clarify the mechanics of space-time near these massive cosmic structures.\n\nSubscribe for weekly science breakdowns and let us know: if you could safely observe a black hole, would you prefer to stay at a distance or get closer?",
       "type": "short",
       "topic": "space",
-      "views": 41,
+      "views": 42,
       "url": "https://www.youtube.com/shorts/wg3pgnfizQE",
       "thumbnail": "https://i.ytimg.com/vi/wg3pgnfizQE/hqdefault.jpg",
       "slug": "why-you-dont-want-to-get-near-a-black-hole"
@@ -252,7 +252,7 @@
       "description": "If the moon disappeared, Earth would face drastic changes. Learn how the absence of our satellite would impact our planet.\n\nThis breakdown explores the immediate consequences of a world without a moon. Nights would become significantly darker, and ocean tides would shrink to about a third of their size, which would have a major impact on marine life. We also examine how solar and lunar eclipses would cease to occur entirely once this celestial body is removed.\n\nOver thousands of years, the loss of this gravitational anchor would destabilize Earth's axial tilt, leading to extreme seasonal variations. Understanding these planetary shifts provides a clearer picture of how essential the moon is to our current climate and biological stability.\n\nSubscribe for weekly science breakdowns and let us know: what do you think would be the most difficult change to adapt to if the moon disappeared?",
       "type": "short",
       "topic": "space",
-      "views": 48,
+      "views": 49,
       "url": "https://www.youtube.com/shorts/WXdOYedEyqU",
       "thumbnail": "https://i.ytimg.com/vi/WXdOYedEyqU/hqdefault.jpg",
       "slug": "why-we-need-the-moon-to-survive"
@@ -818,5 +818,5 @@
       "slug": "youre-time-traveling-right-now-heres-the-proof"
     }
   ],
-  "updated": "2026-12-31T23:38:30+00:00"
+  "updated": "2027-01-01T17:27:06+00:00"
 }
